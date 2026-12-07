@@ -1,0 +1,95 @@
+BROWSER CHOICE
+Choisissez le navigateur ET le profil à chaque lien.
+(English below)
+
+============================================================
+INSTALLER (une seule fois par Mac)
+============================================================
+
+1. Glissez « Browser Choice » sur le dossier « Applications »,
+   dans cette fenêtre.
+
+2. Ouvrez Browser Choice depuis le dossier Applications.
+   macOS bloque l'app la première fois (elle n'est pas signée
+   par Apple). C'est normal :
+   - Ouvrez Réglages Système › Confidentialité et sécurité.
+   - En bas, cliquez « Ouvrir quand même », puis confirmez.
+
+3. Dans la fenêtre Réglages de l'app, onglet « Général » :
+   cliquez « Définir par défaut ». Confirmez avec
+   « Utiliser Browser Choice ».
+
+4. Donnez l'accès aux profils des navigateurs :
+   - Réglages Système › Confidentialité et sécurité ›
+     Accès complet au disque.
+   - Cliquez +, choisissez Applications › Browser Choice,
+     puis activez l'interrupteur.
+   - Quittez Browser Choice (icône ⑂ dans la barre des menus
+     › Quitter), puis cliquez un lien.
+   Sans cette étape, Chrome, Brave, Edge et Firefox
+   apparaissent sans leurs profils.
+
+============================================================
+UTILISER
+============================================================
+
+- Cliquez un lien : la fenêtre « Ouvrir ce lien avec… »
+  s'affiche. Cliquez un profil, ou tapez son numéro (1 à 9).
+  Échap ferme la fenêtre.
+- Cochez « Toujours pour … » (ou touche R) : ce site s'ouvrira
+  ensuite tout seul dans ce profil.
+- Maintenez ⌥ Option en cliquant un lien : la fenêtre
+  s'affiche, même si le site a une règle.
+- Icône ⑂ dans la barre des menus › Réglages… :
+  - Général : position de la fenêtre, action par défaut.
+  - Profils : ordre (glisser-déposer), profils affichés.
+  - Règles : sites ouverts automatiquement.
+
+METTRE À JOUR
+Remplacez l'app dans Applications par la nouvelle version.
+L'accès complet au disque reste actif.
+
+DÉSINSTALLER
+1. Réglages Système › Bureau et Dock › Navigateur web par
+   défaut : choisissez un autre navigateur.
+2. Mettez Browser Choice à la corbeille.
+3. Facultatif : supprimez le dossier
+   ~/Library/Application Support/BrowserChoice (vos réglages).
+
+
+############################################################
+ENGLISH
+############################################################
+
+INSTALL (once per Mac)
+
+1. Drag "Browser Choice" onto the "Applications" folder in this
+   window.
+2. Open Browser Choice from Applications. macOS blocks it the
+   first time (it is not signed by Apple). This is normal:
+   System Settings › Privacy & Security › "Open Anyway".
+3. In the app's Settings, "General" tab: click "Set as default"
+   and confirm "Use Browser Choice".
+4. Give access to browser profiles:
+   System Settings › Privacy & Security › Full Disk Access ›
+   + › Applications › Browser Choice, then turn it on.
+   Quit Browser Choice (⑂ icon in the menu bar › Quit), then
+   click a link.
+
+USE
+
+- Click a link: the "Open this link with…" window appears.
+  Click a profile or press its number (1 to 9). Esc closes it.
+- Tick "Always for …" (or press R) to always open that site
+  with this profile.
+- Hold ⌥ Option when you click a link to see the window even
+  when the site has a rule.
+- ⑂ menu bar icon › Settings… : General, Profiles (drag to
+  reorder, show or hide), Rules.
+
+UNINSTALL
+
+1. System Settings › Desktop & Dock › Default web browser:
+   choose another browser.
+2. Move Browser Choice to the Trash.
+3. Optional: delete ~/Library/Application Support/BrowserChoice.
